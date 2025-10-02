@@ -1,0 +1,6 @@
+@LAB07_RENZO_HostAddress = http://localhost:5098
+
+GET {{LAB07_RENZO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
